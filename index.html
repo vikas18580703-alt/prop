@@ -1,0 +1,1886 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>For Manvitha ❤️</title>
+
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+
+        html,
+        body {
+            margin: 0;
+            width: 100%;
+            min-height: 100%;
+        }
+
+
+        body {
+
+            min-height: 100vh;
+
+            overflow: hidden;
+
+            font-family: Arial, sans-serif;
+
+            color: white;
+
+            background:
+
+                radial-gradient(
+                    circle at 80% 10%,
+                    rgba(255, 70, 160, 0.4),
+                    transparent 30%
+                ),
+
+                radial-gradient(
+                    circle at 10% 90%,
+                    rgba(130, 50, 190, 0.35),
+                    transparent 30%
+                ),
+
+                linear-gradient(
+                    135deg,
+                    #16091f,
+                    #32102f,
+                    #54133f,
+                    #210c32
+                );
+        }
+
+
+        /* ================= STARS ================= */
+
+        .star {
+
+            position: fixed;
+
+            width: 3px;
+            height: 3px;
+
+            border-radius: 50%;
+
+            background: white;
+
+            opacity: 0.5;
+
+            animation:
+                twinkle
+                3s
+                infinite
+                ease-in-out;
+
+            z-index: 1;
+        }
+
+
+        @keyframes twinkle {
+
+            0%,
+            100% {
+                opacity: 0.2;
+            }
+
+            50% {
+                opacity: 1;
+                transform: scale(1.8);
+            }
+
+        }
+
+
+        /* ================= FLOATING HEARTS ================= */
+
+        .heart {
+
+            position: fixed;
+
+            bottom: -60px;
+
+            pointer-events: none;
+
+            z-index: 2;
+
+            animation:
+                floatHeart
+                9s
+                linear
+                infinite;
+
+        }
+
+
+        @keyframes floatHeart {
+
+            0% {
+
+                transform:
+                    translateY(0)
+                    rotate(0deg)
+                    scale(0.7);
+
+                opacity: 0;
+
+            }
+
+            15% {
+                opacity: 0.8;
+            }
+
+            100% {
+
+                transform:
+                    translateY(-115vh)
+                    rotate(360deg)
+                    scale(1.2);
+
+                opacity: 0;
+
+            }
+
+        }
+
+
+        /* ================= PETALS ================= */
+
+        .petal {
+
+            position: fixed;
+
+            top: -40px;
+
+            pointer-events: none;
+
+            z-index: 3;
+
+            animation:
+                fallPetal
+                linear
+                forwards;
+
+        }
+
+
+        @keyframes fallPetal {
+
+            0% {
+
+                transform:
+                    translateY(-40px)
+                    translateX(0)
+                    rotate(0deg);
+
+                opacity: 0;
+
+            }
+
+            10% {
+                opacity: 0.9;
+            }
+
+            50% {
+
+                transform:
+                    translateY(50vh)
+                    translateX(70px)
+                    rotate(360deg);
+
+            }
+
+            100% {
+
+                transform:
+                    translateY(110vh)
+                    translateX(-70px)
+                    rotate(720deg);
+
+                opacity: 0;
+
+            }
+
+        }
+
+
+        /* ==================================================
+           HEART BALLOONS
+        ================================================== */
+
+        .balloon-group {
+
+            position: fixed;
+
+            left: 20px;
+
+            bottom: -400px;
+
+            width: 230px;
+
+            height: 500px;
+
+            z-index: 4;
+
+            animation:
+                balloonsRise
+                7s
+                cubic-bezier(.2,.8,.3,1)
+                forwards;
+
+        }
+
+
+        @keyframes balloonsRise {
+
+            0% {
+                transform: translateY(0);
+            }
+
+            75% {
+                transform: translateY(-70vh);
+            }
+
+            100% {
+                transform: translateY(-64vh);
+            }
+
+        }
+
+
+        .balloon-group.floating {
+
+            animation:
+                windFloat
+                5s
+                ease-in-out
+                infinite alternate;
+
+        }
+
+
+        @keyframes windFloat {
+
+            from {
+
+                transform:
+                    translateY(-64vh)
+                    rotate(-2deg);
+
+            }
+
+            to {
+
+                transform:
+                    translateY(-66vh)
+                    rotate(3deg);
+
+            }
+
+        }
+
+
+        /* ================= HEART BALLOONS ================= */
+
+        .balloon {
+
+            position: absolute;
+
+            width: 72px;
+            height: 72px;
+
+            transform:
+                rotate(-45deg);
+
+            border-radius:
+                8px 50% 50% 50%;
+
+            box-shadow:
+
+                inset
+                -12px
+                -14px
+                18px
+                rgba(0,0,0,0.22),
+
+                inset
+                10px
+                8px
+                15px
+                rgba(255,255,255,0.3),
+
+                0
+                10px
+                20px
+                rgba(0,0,0,0.25);
+
+        }
+
+
+        .balloon::before,
+        .balloon::after {
+
+            content: "";
+
+            position: absolute;
+
+            width: 72px;
+            height: 72px;
+
+            border-radius: 50%;
+
+            background: inherit;
+
+        }
+
+
+        .balloon::before {
+
+            top: -36px;
+            left: 0;
+
+        }
+
+
+        .balloon::after {
+
+            top: 0;
+            left: 36px;
+
+        }
+
+
+        .balloon span {
+
+            position: absolute;
+
+            width: 17px;
+            height: 28px;
+
+            border-radius: 50%;
+
+            background:
+                rgba(255,255,255,0.55);
+
+            top: -5px;
+            left: 10px;
+
+            z-index: 5;
+
+            transform:
+                rotate(45deg);
+
+        }
+
+
+        .red {
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #ff6684,
+                    #d5003d
+                );
+
+            left: 75px;
+            top: 50px;
+
+        }
+
+
+        .pink {
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #ffb0d0,
+                    #ff3e91
+                );
+
+            left: 10px;
+            top: 110px;
+
+        }
+
+
+        .purple {
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #d18aff,
+                    #7025ad
+                );
+
+            left: 125px;
+            top: 125px;
+
+        }
+
+
+        .blue {
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #6de0ff,
+                    #2473d5
+                );
+
+            left: 45px;
+            top: 210px;
+
+        }
+
+
+        .green {
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #a4ffb7,
+                    #20a86a
+                );
+
+            left: 135px;
+            top: 235px;
+
+        }
+
+
+        /* ================= LONG STRINGS ================= */
+
+        .string {
+
+            position: absolute;
+
+            width: 2px;
+
+            height: 230px;
+
+            background:
+                linear-gradient(
+                    to bottom,
+                    rgba(255,255,255,0.65),
+                    rgba(255,255,255,0.1)
+                );
+
+            transform-origin: top;
+
+            z-index: 1;
+
+        }
+
+
+        .s1 {
+            left: 110px;
+            top: 125px;
+            transform: rotate(-7deg);
+        }
+
+
+        .s2 {
+            left: 47px;
+            top: 185px;
+            transform: rotate(7deg);
+        }
+
+
+        .s3 {
+            left: 160px;
+            top: 200px;
+            transform: rotate(-5deg);
+        }
+
+
+        .s4 {
+            left: 82px;
+            top: 280px;
+            transform: rotate(6deg);
+        }
+
+
+        .s5 {
+            left: 170px;
+            top: 305px;
+            transform: rotate(-6deg);
+        }
+
+
+        /* ================= MAIN ================= */
+
+        .container {
+
+            width: 100%;
+
+            min-height: 100vh;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            padding: 20px;
+
+            position: relative;
+
+            z-index: 10;
+
+        }
+
+
+        /* ================= GLASS CARD ================= */
+
+        .card {
+
+            width: 100%;
+
+            max-width: 590px;
+
+            padding:
+                45px 35px;
+
+            text-align: center;
+
+            background:
+                rgba(255,255,255,0.07);
+
+            border:
+                1px solid
+                rgba(255,255,255,0.25);
+
+            border-radius: 35px;
+
+            box-shadow:
+
+                0
+                25px
+                80px
+                rgba(0,0,0,0.35),
+
+                inset
+                0
+                1px
+                0
+                rgba(255,255,255,0.2);
+
+            backdrop-filter:
+                blur(18px);
+
+            -webkit-backdrop-filter:
+                blur(18px);
+
+            animation:
+                cardAppear
+                1s
+                ease;
+
+        }
+
+
+        @keyframes cardAppear {
+
+            from {
+
+                opacity: 0;
+
+                transform:
+                    scale(0.85)
+                    translateY(25px);
+
+            }
+
+            to {
+
+                opacity: 1;
+
+                transform:
+                    scale(1)
+                    translateY(0);
+
+            }
+
+        }
+
+
+        /* ================= ELEGANT NAME ================= */
+
+        .name {
+
+            font-family:
+                "Brush Script MT",
+                "Segoe Script",
+                cursive;
+
+            font-size: 48px;
+
+            color: #ffb1d1;
+
+            text-shadow:
+                0
+                0
+                15px
+                rgba(255,100,170,0.7);
+
+            margin-bottom: 5px;
+
+        }
+
+
+        /* ================= HEADINGS ================= */
+
+        h1 {
+
+            font-family:
+                "Brush Script MT",
+                "Segoe Script",
+                cursive;
+
+            font-size: 62px;
+
+            font-weight: normal;
+
+            line-height: 1.1;
+
+            margin:
+                5px 0 20px;
+
+            color: #fff3f9;
+
+            text-shadow:
+                0
+                3px
+                12px
+                rgba(255,60,140,0.6);
+
+        }
+
+
+        p {
+
+            font-size: 19px;
+
+            line-height: 1.8;
+
+            color: #ffe8f3;
+
+            margin:
+                15px auto;
+
+            max-width: 500px;
+
+        }
+
+
+        .flowers {
+
+            font-size: 35px;
+
+            letter-spacing: 8px;
+
+            margin-bottom: 12px;
+
+        }
+
+
+        /* ================= BUTTONS ================= */
+
+        .buttons {
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            gap: 18px;
+
+            flex-wrap: wrap;
+
+            margin-top: 32px;
+
+        }
+
+
+        button {
+
+            border: none;
+
+            padding:
+                16px 28px;
+
+            min-width: 180px;
+
+            min-height: 52px;
+
+            border-radius: 50px;
+
+            font-size: 17px;
+
+            font-weight: bold;
+
+            cursor: pointer;
+
+            color: white;
+
+            touch-action: manipulation;
+
+            -webkit-tap-highlight-color:
+                transparent;
+
+            transition:
+                transform
+                0.25s ease;
+
+        }
+
+
+        .yes {
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #ff2f68,
+                    #ff5ca8
+                );
+
+            box-shadow:
+                0
+                8px
+                30px
+                rgba(255,50,120,0.45);
+
+        }
+
+
+        .yes:hover {
+
+            transform:
+                scale(1.08);
+
+        }
+
+
+        .no {
+
+            background:
+                rgba(255,255,255,0.12);
+
+            border:
+                1px solid
+                rgba(255,255,255,0.3);
+
+            color:
+                #ffeaf4;
+
+        }
+
+
+        .small-text {
+
+            margin-top: 25px;
+
+            font-size: 14px;
+
+            color: #ffc4dc;
+
+        }
+
+
+        /* ================= HIDDEN PAGES ================= */
+
+        #page2,
+        #success {
+
+            display: none;
+
+        }
+
+
+        /* ================= RING ================= */
+
+        .ring {
+
+            font-size: 75px;
+
+            animation:
+                ringPulse
+                1.5s
+                infinite;
+
+        }
+
+
+        @keyframes ringPulse {
+
+            0%,100% {
+
+                transform:
+                    scale(1);
+
+            }
+
+            50% {
+
+                transform:
+                    scale(1.15)
+                    rotate(5deg);
+
+            }
+
+        }
+
+
+        /* ================= SUCCESS ================= */
+
+        .big-heart {
+
+            font-size: 105px;
+
+            animation:
+                heartbeat
+                1s
+                infinite;
+
+        }
+
+
+        @keyframes heartbeat {
+
+            0%,100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.25);
+            }
+
+        }
+
+
+        .success {
+
+            color: #ffb1d1;
+
+        }
+
+
+        /* ==================================================
+           📱 PHONE MODE
+        ================================================== */
+
+        @media (max-width: 600px) {
+
+
+            body {
+
+                overflow: hidden;
+
+            }
+
+
+            .container {
+
+                padding:
+                    14px;
+
+            }
+
+
+            .card {
+
+                max-width: 100%;
+
+                padding:
+                    30px
+                    18px;
+
+                border-radius:
+                    28px;
+
+            }
+
+
+            .flowers {
+
+                font-size:
+                    27px;
+
+                letter-spacing:
+                    4px;
+
+                margin-bottom:
+                    8px;
+
+            }
+
+
+            .name {
+
+                font-size:
+                    42px;
+
+            }
+
+
+            h1 {
+
+                font-size:
+                    45px;
+
+                margin-bottom:
+                    15px;
+
+            }
+
+
+            p {
+
+                font-size:
+                    16px;
+
+                line-height:
+                    1.6;
+
+            }
+
+
+            .buttons {
+
+                gap:
+                    12px;
+
+                margin-top:
+                    25px;
+
+            }
+
+
+            button {
+
+                width:
+                    100%;
+
+                max-width:
+                    280px;
+
+                min-height:
+                    54px;
+
+                font-size:
+                    16px;
+
+            }
+
+
+            .small-text {
+
+                margin-top:
+                    18px;
+
+            }
+
+
+            .ring {
+
+                font-size:
+                    60px;
+
+            }
+
+
+            .big-heart {
+
+                font-size:
+                    80px;
+
+            }
+
+
+            /* Smaller balloon bunch */
+
+            .balloon-group {
+
+                left:
+                    -15px;
+
+                transform:
+                    scale(0.62);
+
+                transform-origin:
+                    bottom left;
+
+            }
+
+        }
+
+
+        /* ==================================================
+           📱 VERY SMALL PHONES
+        ================================================== */
+
+        @media (max-width: 380px) {
+
+
+            .card {
+
+                padding:
+                    25px
+                    15px;
+
+            }
+
+
+            .name {
+
+                font-size:
+                    37px;
+
+            }
+
+
+            h1 {
+
+                font-size:
+                    39px;
+
+            }
+
+
+            p {
+
+                font-size:
+                    15px;
+
+            }
+
+
+            .flowers {
+
+                font-size:
+                    24px;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- ================= STARS ================= -->
+
+    <div class="star"
+         style="left:12%;top:15%;">
+    </div>
+
+    <div class="star"
+         style="left:30%;top:8%;">
+    </div>
+
+    <div class="star"
+         style="left:52%;top:18%;">
+    </div>
+
+    <div class="star"
+         style="left:75%;top:10%;">
+    </div>
+
+    <div class="star"
+         style="left:90%;top:30%;">
+    </div>
+
+    <div class="star"
+         style="left:20%;top:65%;">
+    </div>
+
+    <div class="star"
+         style="left:80%;top:70%;">
+    </div>
+
+
+    <!-- ================= BALLOONS ================= -->
+
+    <div class="balloon-group"
+         id="balloonGroup">
+
+
+        <div class="balloon red">
+            <span></span>
+        </div>
+
+
+        <div class="balloon pink">
+            <span></span>
+        </div>
+
+
+        <div class="balloon purple">
+            <span></span>
+        </div>
+
+
+        <div class="balloon blue">
+            <span></span>
+        </div>
+
+
+        <div class="balloon green">
+            <span></span>
+        </div>
+
+
+        <div class="string s1"></div>
+
+        <div class="string s2"></div>
+
+        <div class="string s3"></div>
+
+        <div class="string s4"></div>
+
+        <div class="string s5"></div>
+
+    </div>
+
+
+    <!-- ================= FLOATING HEARTS ================= -->
+
+    <div class="heart"
+         style="left:10%;animation-delay:1s;">
+        ❤️
+    </div>
+
+    <div class="heart"
+         style="left:28%;animation-delay:4s;">
+        💕
+    </div>
+
+    <div class="heart"
+         style="left:48%;animation-delay:2s;">
+        💗
+    </div>
+
+    <div class="heart"
+         style="left:70%;animation-delay:5s;">
+        💖
+    </div>
+
+    <div class="heart"
+         style="left:90%;animation-delay:3s;">
+        💘
+    </div>
+
+
+    <!-- ================= MAIN ================= -->
+
+    <div class="container">
+
+
+        <!-- ================= PAGE 1 ================= -->
+
+        <div class="card"
+             id="page1">
+
+
+            <div class="flowers">
+                🌹 ✨ 🌸
+            </div>
+
+
+            <div class="name">
+                Manvitha ❤️
+            </div>
+
+
+            <h1>
+                I Love You
+            </h1>
+
+
+            <p id="typing"></p>
+
+
+            <div class="buttons">
+
+
+                <button
+                    class="yes"
+                    id="loveButton">
+
+                    Love You Too 🥰
+
+                </button>
+
+
+                <button
+                    class="no"
+                    id="hateButton">
+
+                    I Hate You 😈
+
+                </button>
+
+
+            </div>
+
+
+            <div class="small-text">
+                Choose wisely... 😉
+            </div>
+
+
+        </div>
+
+
+
+        <!-- ================= PAGE 2 ================= -->
+
+        <div class="card"
+             id="page2">
+
+
+            <div class="ring">
+                💍
+            </div>
+
+
+            <div class="flowers">
+                🌹 💐 🌷
+            </div>
+
+
+            <div class="name">
+                Manvitha ❤️
+            </div>
+
+
+            <h1>
+                Will You Marry Me?
+            </h1>
+
+
+            <p>
+
+                I don't want just today with you...
+
+                <br>
+
+                I want every tomorrow. ❤️
+
+            </p>
+
+
+            <div class="buttons">
+
+
+                <button
+                    class="yes"
+                    id="yesButton">
+
+                    YES 😍
+
+                </button>
+
+
+                <button
+                    class="no"
+                    id="noButton">
+
+                    NO 🥺
+
+                </button>
+
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- ================= SUCCESS ================= -->
+
+        <div class="card"
+             id="success">
+
+
+            <div class="big-heart">
+                ❤️
+            </div>
+
+
+            <h1 class="success">
+                SHE SAID YES!!! 😭❤️
+            </h1>
+
+
+            <p>
+
+                Manvitha, you just made me
+                the happiest person alive. 🥹
+
+                <br><br>
+
+                I promise to make you smile,
+                annoy you,
+                support you,
+                and love you...
+
+                <br><br>
+
+                Forever. 💍❤️
+
+            </p>
+
+
+            <div style="font-size:40px;">
+                🎉 💕 🥰 💍 🌹 ❤️ 🎉
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+
+    <script>
+
+
+        /* ================= TYPING ================= */
+
+        const message =
+            "You are one of the most beautiful parts of my life... And there is something I've been wanting to ask you. ❤️";
+
+
+        let letter = 0;
+
+
+        function typeMessage() {
+
+            if (letter < message.length) {
+
+                document
+                    .getElementById("typing")
+                    .textContent +=
+                    message.charAt(letter);
+
+                letter++;
+
+                setTimeout(
+                    typeMessage,
+                    45
+                );
+
+            }
+
+        }
+
+
+        typeMessage();
+
+
+
+        /* ================= BALLOON WIND ================= */
+
+        setTimeout(
+            function () {
+
+                document
+                    .getElementById("balloonGroup")
+                    .classList
+                    .add("floating");
+
+            },
+            7200
+        );
+
+
+
+        /* ================= ESCAPE BUTTON ================= */
+
+        function escapeButton(button) {
+
+
+            const x =
+                Math.random() * 180 - 90;
+
+
+            const y =
+                Math.random() * 150 - 75;
+
+
+            button.style.transform =
+                `translate(${x}px, ${y}px)`;
+
+        }
+
+
+
+        /* ================= FIRST NO ================= */
+
+        const hateButton =
+            document.getElementById(
+                "hateButton"
+            );
+
+
+        hateButton.addEventListener(
+            "mouseover",
+            function () {
+
+                escapeButton(
+                    hateButton
+                );
+
+            }
+        );
+
+
+        hateButton.addEventListener(
+            "touchstart",
+            function (event) {
+
+                event.preventDefault();
+
+                escapeButton(
+                    hateButton
+                );
+
+            },
+            {
+                passive: false
+            }
+        );
+
+
+
+        /* ================= LOVE BUTTON ================= */
+
+        document
+            .getElementById("loveButton")
+            .addEventListener(
+                "click",
+                function () {
+
+
+                    startMusic();
+
+
+                    document
+                        .getElementById("page1")
+                        .style.display =
+                        "none";
+
+
+                    document
+                        .getElementById("page2")
+                        .style.display =
+                        "block";
+
+                }
+            );
+
+
+
+        /* ================= SECOND NO ================= */
+
+        const noButton =
+            document.getElementById(
+                "noButton"
+            );
+
+
+        noButton.addEventListener(
+            "mouseover",
+            function () {
+
+                escapeButton(
+                    noButton
+                );
+
+            }
+        );
+
+
+        noButton.addEventListener(
+            "touchstart",
+            function (event) {
+
+                event.preventDefault();
+
+                escapeButton(
+                    noButton
+                );
+
+            },
+            {
+                passive: false
+            }
+        );
+
+
+
+        /* ================= YES ================= */
+
+        document
+            .getElementById("yesButton")
+            .addEventListener(
+                "click",
+                function () {
+
+
+                    document
+                        .getElementById("page2")
+                        .style.display =
+                        "none";
+
+
+                    document
+                        .getElementById("success")
+                        .style.display =
+                        "block";
+
+
+                    celebrate();
+
+                }
+            );
+
+
+
+        /* ================= CELEBRATION ================= */
+
+        function celebrate() {
+
+
+            for (
+                let i = 0;
+                i < 70;
+                i++
+            ) {
+
+
+                const heart =
+                    document.createElement(
+                        "div"
+                    );
+
+
+                heart.textContent =
+                    [
+                        "❤️",
+                        "💕",
+                        "💖",
+                        "💗",
+                        "💘"
+                    ]
+                    [
+                        Math.floor(
+                            Math.random() * 5
+                        )
+                    ];
+
+
+                heart.style.position =
+                    "fixed";
+
+
+                heart.style.left =
+                    Math.random() * 100 +
+                    "%";
+
+
+                heart.style.top =
+                    Math.random() * 100 +
+                    "%";
+
+
+                heart.style.fontSize =
+                    20 +
+                    Math.random() * 40 +
+                    "px";
+
+
+                heart.style.zIndex =
+                    "100";
+
+
+                document
+                    .body
+                    .appendChild(
+                        heart
+                    );
+
+
+                heart.animate(
+
+                    [
+
+                        {
+                            transform:
+                                "scale(0)",
+
+                            opacity: 0
+                        },
+
+                        {
+                            transform:
+                                "scale(1.5)",
+
+                            opacity: 1
+                        },
+
+                        {
+                            transform:
+                                "translateY(-300px) rotate(360deg)",
+
+                            opacity: 0
+                        }
+
+                    ],
+
+                    {
+
+                        duration:
+                            2000 +
+                            Math.random() * 2500,
+
+                        easing:
+                            "ease-out"
+
+                    }
+
+                );
+
+
+                setTimeout(
+                    () => heart.remove(),
+                    5000
+                );
+
+            }
+
+        }
+
+
+
+        /* ================= PETALS ================= */
+
+        function createPetal() {
+
+
+            const petal =
+                document.createElement(
+                    "div"
+                );
+
+
+            petal.className =
+                "petal";
+
+
+            petal.textContent =
+                Math.random() > 0.5
+                ? "🌹"
+                : "🌸";
+
+
+            petal.style.left =
+                Math.random() * 100 +
+                "%";
+
+
+            petal.style.fontSize =
+                15 +
+                Math.random() * 20 +
+                "px";
+
+
+            petal.style.animationDuration =
+                6 +
+                Math.random() * 6 +
+                "s";
+
+
+            document
+                .body
+                .appendChild(
+                    petal
+                );
+
+
+            setTimeout(
+                () => petal.remove(),
+                13000
+            );
+
+        }
+
+
+        setInterval(
+            createPetal,
+            800
+        );
+
+
+
+        /* ================= MUSIC ================= */
+
+        let audioContext = null;
+
+        let musicStarted = false;
+
+        let musicTimer = null;
+
+
+        function startMusic() {
+
+
+            if (musicStarted)
+                return;
+
+
+            musicStarted = true;
+
+
+            const AudioContext =
+                window.AudioContext ||
+                window.webkitAudioContext;
+
+
+            if (!AudioContext)
+                return;
+
+
+            audioContext =
+                new AudioContext();
+
+
+            if (
+                audioContext.state ===
+                "suspended"
+            ) {
+
+                audioContext.resume();
+
+            }
+
+
+            const notes = [
+
+                261.63,
+                329.63,
+                392.00,
+                329.63,
+
+                293.66,
+                349.23,
+                440.00,
+                349.23
+
+            ];
+
+
+            let index = 0;
+
+
+            function playNote() {
+
+
+                if (!audioContext)
+                    return;
+
+
+                const oscillator =
+                    audioContext
+                        .createOscillator();
+
+
+                const gain =
+                    audioContext
+                        .createGain();
+
+
+                oscillator.type =
+                    "sine";
+
+
+                oscillator.frequency.value =
+                    notes[index];
+
+
+                const now =
+                    audioContext.currentTime;
+
+
+                gain.gain.setValueAtTime(
+                    0,
+                    now
+                );
+
+
+                gain.gain.linearRampToValueAtTime(
+                    0.055,
+                    now + 0.08
+                );
+
+
+                gain.gain.linearRampToValueAtTime(
+                    0,
+                    now + 0.85
+                );
+
+
+                oscillator.connect(gain);
+
+
+                gain.connect(
+                    audioContext.destination
+                );
+
+
+                oscillator.start(now);
+
+
+                oscillator.stop(
+                    now + 0.9
+                );
+
+
+                index =
+                    (index + 1) %
+                    notes.length;
+
+            }
+
+
+            playNote();
+
+
+            musicTimer =
+                setInterval(
+                    playNote,
+                    900
+                );
+
+        }
+
+    </script>
+
+</body>
+
+</html>
